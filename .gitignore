@@ -1,0 +1,26 @@
+# Local dependencies and build output
+node_modules/
+.remotion/
+.cache/
+dist/
+out/
+work/
+outputs/
+
+# Local design projects and exports
+/project/
+*.psd
+*.psb
+*.zip
+*.log
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.npmrc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

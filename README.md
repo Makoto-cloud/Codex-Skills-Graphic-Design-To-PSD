@@ -6,7 +6,6 @@
 
 <p align="center">
   Dari satu gambar referensi ke PNG siap pakai dan PSD berlapis untuk Photoshop.<br>
-  <strong>Skill Codex karya EHANZ</strong>
 </p>
 
 <p align="center">

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion Graphic Still"
+  short_description: "Recreate desain menjadi PNG dan PSD berlapis raster"
+  default_prompt: "Gunakan $remotion-graphic-still untuk recreate desain grafis dari referensi menjadi PNG dan PSD berlapis raster. Tanyakan referensi, rasio, aset, dan tulisan yang belum saya berikan."
